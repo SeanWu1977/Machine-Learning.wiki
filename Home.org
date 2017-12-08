@@ -1,0 +1,8 @@
+# Python in virtualenv
+
+1. Install Python 3.x
+2. 建立工作資料夾
+`mkdir d:\workspace`
+3. 生成虛擬環境
+`cd d:\workspace`
+`virtualenv venv`  
