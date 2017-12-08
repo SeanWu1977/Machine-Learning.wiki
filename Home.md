@@ -7,8 +7,9 @@
  `cd d:\workspace`    # 切換至工作目錄<br />
  `virtualenv venv`    # 產生虛擬環境venv<br />
 4. 啟用虛擬環境<br />
- `venv\Scripts\activate.bat`    # 啟用指令<br />
- `(venv) D:\workspace\venv\`    # 代表已進入虛擬環境
+ `venv\Scripts\activate.bat`    # 啟用虛擬環境<br />
+ `(venv) D:\workspace\venv\`    # (venv)代表已進入虛擬環境<br />
+ `venv\Scripts\deactivate.bat`    # 離開虛擬環境
 5. 虛擬環境內操作<br />
  `START /B python -m idlelib.idle`    # 在虛擬環境中啟用python IDLE(視窗模式)<br />
  `pip install numpy scipy scikit-learn matplotlib pandas`    # 安裝套件<br />
