@@ -20,3 +20,5 @@
     * pandas 提供資料格式(Data Frame)來進行分析資料<br />
  
 
+> 補充
+> feature scaling 特微縮放 ex. 1-100 ==> 0-1
