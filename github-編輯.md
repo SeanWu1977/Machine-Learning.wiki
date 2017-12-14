@@ -1,19 +1,24 @@
-```diff
-+ this will be highlighted in green
-- this will be highlighted in red
+` ```diff `<BR>
+` + this will be highlighted in green `<BR>
+` - this will be highlighted in red `<BR>
+` ``` `<BR>
+```diff 
++ this will be highlighted in green `<BR>
+- this will be highlighted in red `<BR>
 ```
 
 
-```json
-   // code for coloring
-```
-```html
-   // code for coloring
-```
-```js
-   // code for coloring
-```
-```css
-   // code for coloring
-```
+
+` ```json `<BR>
+`   // code for coloring`<BR>
+` ``` `<BR>
+` ```html `<BR>
+   `// code for coloring`<BR>
+` ``` `<BR>
+` ```js `<BR>
+   `// code for coloring`<BR>
+` ``` `<BR>
+` ```css `<BR>
+   `// code for coloring`<BR>
+` ``` `<BR>
 [Visit help page ](https://help.github.com/categories/writing-on-github/)
