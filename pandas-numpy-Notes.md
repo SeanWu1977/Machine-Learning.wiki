@@ -1,5 +1,6 @@
 ``` python
 import pandas as pd
+import numpy as np
 
 # col1的資料
 city = ["TW", "BJ", "TK", "SF", "NY", "KH"]
@@ -15,8 +16,8 @@ df = pd.DataFrame(dict)
 
 # 讀取csv並轉成dataframe
 df = pd.read_csv("file_path",header=(None|colume|...) , sep=",")
-
-
+# df轉array(沒有rol_index & col_index, 變成list)
+df.values
 # 讀row name，沒有的話就是顯示0,1,2,3,...
 df.index
 # 讀column name，沒有的話就是顯示0,1,2,3,...
