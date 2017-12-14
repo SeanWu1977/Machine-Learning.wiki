@@ -1,6 +1,7 @@
 ``` python
 import pandas as pd
 import numpy as np
+import matplotlib.pyplot as plt
 
 # col1的資料
 city = ["TW", "BJ", "TK", "SF", "NY", "KH"]
@@ -47,5 +48,9 @@ df.iloc[row_index,col_index]
 df.ix[row_index,col_index|col_name]
 
 
+# 繪圖
+# [X],[Y] 表x,y 座標
+# marker 在圖上顯示的文字
+plt.scater([X], [Y], maker="x", color='red', label='setosa')
 
 ```
