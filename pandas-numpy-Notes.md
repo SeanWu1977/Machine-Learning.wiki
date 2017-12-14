@@ -46,7 +46,12 @@ df[df.col0 > 100]
 np.where(y == ' ' ,-1 , 1)
 # 刪除重覆值 like sql distinct
 np.unique(y)
-
+# 將y轉為1維陣列
+y.ravel()
+# 產生一陣列最小值為n, 最大值不可超過m, n(next) = n(pre) + resolution 
+np.arrange(n,m,resolution)
+# meshgrid(x,y)
+meshgrid(x,y)
 
 # .loc .iloc .ix
 # n:m ==> n ~ m-1
