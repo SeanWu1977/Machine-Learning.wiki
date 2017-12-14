@@ -2,15 +2,15 @@
 import pandas as pd
 
 # col1的資料
-groups = ["Modern Web", "DevOps", "Cloud", "Big Data", "Security", "自我挑戰組"]
+city = ["TW", "BJ", "TK", "SF", "NY", "KH"]
 # col2的資料
-ironmen = [46, 8, 12, 12, 6, 58]
+amount = [30, 12, 6, 31, 44, 15]
 # combine with column name
-ironmen_dict = {"groups": groups,
-                "ironmen": ironmen
-                }
+dict = {"city ": city ,
+        "amount ": amount 
+       }
 # 將dictionary 轉 dataframe
-pd.DataFrame()
+df = pd.DataFrame(dict)
 
 
 # 讀取csv並轉成dataframe
