@@ -1,8 +1,22 @@
 ``` python
 import pandas as pd
 
+# col1的資料
+groups = ["Modern Web", "DevOps", "Cloud", "Big Data", "Security", "自我挑戰組"]
+# col2的資料
+ironmen = [46, 8, 12, 12, 6, 58]
+# combine with column name
+ironmen_dict = {"groups": groups,
+                "ironmen": ironmen
+                }
+# 將dictionary 轉 dataframe
+pd.DataFrame()
+
+
 # 讀取csv並轉成dataframe
 df = pd.read_csv("file_path",header=(None|colume|...) , sep=",")
+
+
 # 讀row name，沒有的話就是顯示0,1,2,3,...
 df.index
 # 讀column name，沒有的話就是顯示0,1,2,3,...
