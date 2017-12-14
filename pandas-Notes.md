@@ -7,6 +7,13 @@ df = pd.read_csv("file_path",header=(None|colume|...) , sep=",")
 df.index
 # 讀column name，沒有的話就是顯示0,1,2,3,...
 df.columns
+# 讀前n筆(預設是 n = 5 )
+df.head(n)
+# 讀最後n筆(預設是 n = 5 )
+df.tail(n)
+# 讀取col0 大於 100 的記錄
+df[df.col0 < 100]
+
 
 
 # 讀取xls，結果會是sheet
