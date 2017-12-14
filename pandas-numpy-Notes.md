@@ -16,7 +16,16 @@ df = pd.DataFrame(dict)
 
 # 讀取csv並轉成dataframe
 df = pd.read_csv("file_path",header=(None|colume|...) , sep=",")
-# df轉array(沒有rol_index & col_index, 變成list)
+
+
+# 讀取xls，結果會是sheet
+xls = pd.ExcelFile("file_path")
+# 讀取sheet1並轉成dataframe
+sheet1 = xls.parse("Sheet1")
+
+
+
+# df轉array(沒有rol_index & col_index, 變成 numpy 的 array)
 df.values
 # 讀row name，沒有的話就是顯示0,1,2,3,...
 df.index
@@ -37,9 +46,6 @@ df.loc[row_index,col_name]
 df.iloc[row_index,col_index]
 df.ix[row_index,col_index|col_name]
 
-# 讀取xls，結果會是sheet
-xls = pd.ExcelFile("file_path")
-# 讀取sheet1並轉成dataframe
-sheet1 = xls.parse("Sheet1")
+
 
 ```
