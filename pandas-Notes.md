@@ -29,6 +29,12 @@ df.tail(n)
 df[df.col0 > 100]
 
 
+# .loc .iloc .ix
+# n:m ==> n ~ m-1
+# [x,y,z,...] ==> x,y,z,...
+df.loc([row_index],[col_name])  
+df.iloc([row_index],[col_index])
+df.ix([row_index],[col_index|col_name]) 
 
 # 讀取xls，結果會是sheet
 xls = pd.ExcelFile("file_path")
