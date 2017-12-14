@@ -12,7 +12,7 @@ df.head(n)
 # 讀最後n筆(預設是 n = 5 )
 df.tail(n)
 # 讀取col0 大於 100 的記錄
-df[df.col0 < 100]
+df[df.col0 > 100]
 
 
 
