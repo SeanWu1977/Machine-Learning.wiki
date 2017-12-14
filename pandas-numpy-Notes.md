@@ -51,6 +51,6 @@ df.ix[row_index,col_index|col_name]
 # 繪圖
 # [X],[Y] 表x,y 座標
 # marker 在圖上顯示的文字
-plt.scatter([X], [Y], marker="x", color='red', label='setosa')
-plt.plot([X], [Y], marker="x", color='red', label='setosa')
+plt.scatter([X], [Y], marker="x", color='red', label='setosa')  # 畫點
+plt.plot([X], [Y], marker="x", color='red', label='setosa')     # 畫線
 ```
