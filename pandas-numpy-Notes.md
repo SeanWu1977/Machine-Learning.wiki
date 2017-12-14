@@ -40,6 +40,14 @@ df.tail(n)
 df[df.col0 > 100]
 
 
+# np function
+# y 1d array 
+# where(cond, ture value, false value)
+np.where(y == ' ' ,-1 , 1)
+# 刪除重覆值 like sql distinct
+np.unique(y)
+
+
 # .loc .iloc .ix
 # n:m ==> n ~ m-1
 # [x,y,z,...] ==> x,y,z,...
