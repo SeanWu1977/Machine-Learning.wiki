@@ -50,8 +50,19 @@ np.unique(y)
 y.ravel()
 # 產生一陣列最小值為n, 最大值不可超過m, n(next) = n(pre) + resolution 
 np.arrange(n,m,resolution)
-# meshgrid(x,y)
-meshgrid(x,y)
+# 產生有x個值的均等陣列，最小值為n, 最為m ，前值與後值差相同
+np.linspace(n,m,num=x)
+# 用x,y此兩個一維陣列產生x,y矩陣
+x = [1, 2, 3]
+y = [0, 1]
+# 可看成以下2維陣列
+# 1,0  2,0  3,0
+# 1,1  2,1  3,1
+vx,vy = meshgrid(x,y)
+vx = [[1, 2, 3], [1, 2, 3]]  # 把2維陣列的x值取出成為vx陣列
+vy = [[0, 0, 0], [1, 1, 1]]  # 把2維陣列的y值取出成為vy陣列
+
+
 
 # .loc .iloc .ix
 # n:m ==> n ~ m-1
