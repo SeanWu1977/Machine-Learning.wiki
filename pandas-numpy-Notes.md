@@ -77,4 +77,5 @@ df.ix[row_index,col_index|col_name]
 # marker 在圖上顯示的文字
 plt.scatter([X], [Y], marker="x", color='red', label='setosa')  # 畫點
 plt.plot([X], [Y], marker="x", color='red', label='setosa')     # 畫線
+plt.contourf(xx1, xx2, z, alpha=0.4, cmap=cmap)   # 畫等高圖，(xx1,xx2)為座標，z為高度，alpha為透明度，cmap為顏色陣列
 ```
