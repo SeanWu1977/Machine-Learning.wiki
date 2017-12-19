@@ -8,6 +8,13 @@ from sklearn.cross_validation import train_test_split
 # 將資料正規化函數
 from sklearn.preprocessing import StandardScaler
 
+# 感知器函數
+from sklearn.linear_model import Perceptron
+
+# 效能指標模組
+# accuracy_score 算正確率
+from sklearn.metrics import accuracy_score
+
 # 使用scikit-learn中內建的訓練資料
 # 鳶尾花數據
 iris = datasets.load_iris() 
@@ -32,4 +39,12 @@ sc.mean_
 # 利用sc.fit算出來的平均值與標準差來正規化訓練集與測試集
 X_train_std = sc.transform(X_train)
 X_test_std = sc.transform(X_test)
+
+# 模型訓練
+ppn = Perceptron(max_iter=40, eta0=0.01, random_state=0)
+ppn.fit(X_train_std, y_train)
+
+# 預測
+y_pred = ppn.predict(X_test_std)
+accuracy_score(y_test, y_pred)
 ```
