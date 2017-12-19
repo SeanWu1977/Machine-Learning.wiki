@@ -35,7 +35,6 @@ sc.fit(X_train)
 # 查平均值與標準差，回傳陣列[平均值，標準差]
 sc.mean_
 
-
 # 利用sc.fit算出來的平均值與標準差來正規化訓練集與測試集
 X_train_std = sc.transform(X_train)
 X_test_std = sc.transform(X_test)
