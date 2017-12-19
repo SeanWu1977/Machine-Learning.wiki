@@ -27,5 +27,6 @@
 
 
 ### 陣列隨機排序
-`r=np.random.permutation(n)` 傳回0~n隨機排序陣列
-`RX=X[r]`  回傳依r所指定的順序陣列
+`np.random.seed(n)`  當相同，下一次的random結果會相同 <BR>
+`r=np.random.permutation(n)` 傳回0~n隨機排序陣列 <BR>
+`RX=X[r]`  回傳依r所指定的順序陣列 <BR>
