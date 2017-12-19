@@ -30,3 +30,7 @@
 > `np.random.seed(n)`  當n相同，random結果會相同 <BR>
 > `r=np.random.permutation(n)` 傳回0~(n-1)隨機排序陣列 <BR>
 > `RX=X[r]`  回傳依r所指定的順序陣列 <BR>
+
+
+### 將多維陣列轉為1維陣列
+> `x.ravel()`  
