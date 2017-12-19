@@ -17,7 +17,15 @@
 > x = [1,2,3,4] <BR>
 > y = [5,6,7,8] <BR>
 > zip(x,y) = [(1,5),(2,6),(3,7),(4,8)]
+
+
+
 ### python 內積 (2,3較好)
 >1. `sum([x*y for i,j in zip(x,y)])` <BR>
 >2. `x.dot(y)`  (import numpy as np)<BR> 
 >3. `np.dot(x,y)`  (import numpy as np)<BR>
+
+
+### 陣列隨機排序
+`r=np.random.permutation(n)` 傳回0~n隨機排序陣列
+`RX=X[r]`  回傳依r所指定的順序陣列
