@@ -39,6 +39,13 @@ df.tail(n)
 # 讀取col0 大於 100 的記錄
 df[df.col0 > 100]
 
+# .loc .iloc .ix
+# n:m ==> n ~ m-1
+# [x,y,z,...] ==> x,y,z,...
+df.loc[row_index,col_name]  
+df.iloc[row_index,col_index]
+df.ix[row_index,col_index|col_name]
+
 
 # np function
 # y 1d array 
@@ -62,14 +69,16 @@ vx,vy = meshgrid(x,y)
 vx = [[1, 2, 3], [1, 2, 3]]  # 把2維陣列的x值取出成為vx陣列
 vy = [[0, 0, 0], [1, 1, 1]]  # 把2維陣列的y值取出成為vy陣列
 
-
-
-# .loc .iloc .ix
-# n:m ==> n ~ m-1
-# [x,y,z,...] ==> x,y,z,...
-df.loc[row_index,col_name]  
-df.iloc[row_index,col_index]
-df.ix[row_index,col_index|col_name]
+# 陣列合併
+np.array([A, B])
+np.vstack((A, B))
+A = np.array([1,1,1])
+B = np.array([2,2,2])
+# 以上兩個指令會產生相同結果
+array([[1, 1, 1],
+       [2, 2, 2]])
+np.hstack((A, B))
+array([1, 1, 1, 2, 2, 2])
 
 
 # 繪圖
