@@ -1,6 +1,8 @@
 ``` python
 from sklearn import datasets
 import numpy as np
+import plot_decision_regions as pdr
+import matplotlib.pyplot as plt
 
 # 將資料分為訓練集與測試集函數
 from sklearn.cross_validation import train_test_split
@@ -45,5 +47,17 @@ ppn.fit(X_train_std, y_train)
 
 # 預測
 y_pred = ppn.predict(X_test_std)
-accuracy_score(y_test, y_pred)
+print(accuracy_score(y_test, y_pred))
+
+
+# 繪圖
+X_combined_std = np.vstack((X_train_std, X_test_std))
+y_combined = np.hstack((y_train, y_test))
+pdr.plot_decision_regions(X=X_combined_std, y=y_combined,
+                          classifier=ppn, test_idx=range(105,150))
+plt.xlabel('petal length [standardized]')
+plt.ylabel('petal width [standardized]')
+plt.legend(loc="upper left")
+plt.show()
+
 ```
