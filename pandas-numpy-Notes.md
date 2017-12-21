@@ -3,6 +3,8 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
+############################ pandas ########################################################
+
 # col1的資料
 city = ["TW", "BJ", "TK", "SF", "NY", "KH"]
 # col2的資料
@@ -47,7 +49,9 @@ df.iloc[row_index,col_index]
 df.ix[row_index,col_index|col_name]
 
 
-# # np function
+
+
+############################ numpy ########################################################
 # y 1d array 
 # where(cond, ture value, false value)
 np.where(y == ' ' ,-1 , 1)
@@ -95,7 +99,9 @@ x.ravel()
 x.shape  回傳list為每一維度的長度(d1, d2, ...)
 
 
-# 繪圖
+
+
+############################  plot  ########################################################
 # [X],[Y] 表x,y 座標
 # marker 在圖上顯示的文字
 plt.scatter([X], [Y], marker="x", color='red', label='setosa')  # 畫點
