@@ -6,6 +6,8 @@
 3. 生成虛擬環境<br />
  `cd d:\workspace`    # 切換至工作目錄<br />
  `virtualenv venv`    # 產生虛擬環境venv<br />
+ `virtualenv --system-site-packages venv` # 會把本機安裝的package一併安裝於venv <br />
+ `virtualenv -p /usr/bin/python2.7 venv` # 可指定安裝python版本安裝於venv <br />
 4. 啟用虛擬環境<br />
  `venv\Scripts\activate.bat`    # 啟用虛擬環境<br />
  `(venv) D:\workspace\venv\`    # (venv)代表已進入虛擬環境<br />
