@@ -1,0 +1,3 @@
+* decision boundary
+* separating hyperplane
+* 
