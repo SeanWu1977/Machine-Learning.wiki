@@ -47,7 +47,7 @@ df.iloc[row_index,col_index]
 df.ix[row_index,col_index|col_name]
 
 
-# np function
+# # np function
 # y 1d array 
 # where(cond, ture value, false value)
 np.where(y == ' ' ,-1 , 1)
@@ -79,6 +79,20 @@ array([[1, 1, 1],
        [2, 2, 2]])
 np.hstack((A, B))
 array([1, 1, 1, 2, 2, 2])
+
+
+
+# 陣列隨機排序
+np.random.seed(n)  #當n相同，random結果會相同 
+r=np.random.permutation(n) #傳回0~(n-1)隨機排序陣列 
+RX=X[r]  #回傳依r所指定的順序陣列 
+
+
+# 將多維陣列轉為1維陣列
+x.ravel()  
+
+# 看陣列長像
+x.shape  回傳list為每一維度的長度(d1, d2, ...)
 
 
 # 繪圖
