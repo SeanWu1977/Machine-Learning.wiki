@@ -122,4 +122,7 @@ plt.axhspan(y_min,y_max,facecolor='',alpha=1.0,ls='dotted')# y_min ~ y_max 填�
 # 'black' or 'k'	Black	[0 0 0]
 plt.yticks([0.0, , 0.5, 1.0]) # 畫 y 軸刻度
 plt.ylim(0.0, 1.0)  # 設定 y 軸最小/最大刻度
+fig = plt.figure(num = 'test', figsize = (10, 10)) # 設定圖案標題 (like : program name on top of program screen)，大小(英寸)
+ax = plt.subplot(111) # 同plt.subplot(1, 1, 1) ==> (row, col, plot index)
+
 ```
