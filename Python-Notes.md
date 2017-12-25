@@ -25,3 +25,12 @@
 >2. `x.dot(y)`  (import numpy as np)<BR> 
 >3. `np.dot(x,y)`  (import numpy as np)<BR>
 
+
+### Conditional expressions
+> [ function(x) if x > 0 else '' for x in row ] <BR>
+> 對每一筆row，當x > 0 執行function(x) 否則 回傳 ''<BR>
+> 輸入長度 = 輸出長度
+### list comprehensions 
+> [x for x in S if x % 2 == 0] <BR>
+> 對每一個 x 而言， 只有x % 2 == 0 時回傳x至list
+> 輸入長度 >= 輸出長度
