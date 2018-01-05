@@ -16,9 +16,21 @@ dict = {"city ": city ,
 # 將dictionary 轉 dataframe
 df = pd.DataFrame(dict)
 
-
 # 讀取csv並轉成dataframe
 df = pd.read_csv("file_path",header=(None|colume|...) , sep=",")
+from io import StringIO
+csv_data = '''
+A,B,C,D
+1,2,3,4
+,4,,5
+3,6,33,77
+123,66,33,'''
+# python 2.7 , csv_data = unicode(csv_data)
+df=pd.read_csv(StringIO(csv_data))
+#回傳dataframe, 結果為每個欄位是否為null(true/false)
+df.isnull
+
+
 
 
 # 讀取xls，結果會是sheet
@@ -28,7 +40,7 @@ sheet1 = xls.parse("Sheet1")
 
 
 
-# df轉array(沒有rol_index & col_index, 變成 numpy 的 array)
+# dataframe 轉 array (pandas to numpy,沒有rol_index & col_index, 變成 numpy 的 array)
 df.values
 # 讀row name，沒有的話就是顯示0,1,2,3,...
 df.index
