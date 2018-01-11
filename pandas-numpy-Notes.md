@@ -46,6 +46,8 @@ df.values
 df.index
 # 讀column name，沒有的話就是顯示0,1,2,3,...
 df.columns
+# 設定column name
+df.columns = ['ColA','ColB','ColC']
 # 讀前n筆(預設是 n = 5 )
 df.head(n)
 # 讀最後n筆(預設是 n = 5 )
@@ -59,10 +61,21 @@ df[df.col0 > 100]
 df.loc[row_index,col_name]  
 df.iloc[row_index,col_index]
 df.ix[row_index,col_index|col_name]
+# 判斷df的欄位KKBER == 100 ，並只抓出第一/三欄
+df[df.KKBER == 100].iloc[:,[0,2]]
 
+# 重置索引 (iloc,loc.ix取出後，索引值會跟原本一樣，不會自動由 0 排列)
+df.reset_index(drop=True)
 
+# loop dataframe
+for idx,v in df.iterrows():
+  v[0] # 取第一欄位值 
 
+# 刪除row by index
+df = df.drop(idx)
 
+# 字串取代
+df = df.replace("abc","ABC")
 ############################ numpy ########################################################
 # y 1d array 
 # where(cond, ture value, false value)
