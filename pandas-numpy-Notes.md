@@ -4,6 +4,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 ############################ pandas ########################################################
+# ignore warning message : A value is trying to be set on a copy of a slice from a DataFrame
+pd.options.mode.chained_assignment = None
 
 # col1的資料
 city = ["TW", "BJ", "TK", "SF", "NY", "KH"]
