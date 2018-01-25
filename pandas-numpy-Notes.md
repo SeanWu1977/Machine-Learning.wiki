@@ -88,7 +88,9 @@ df.col.str.lstrip('0')
 df['col'].str.lstrip('0')
 
 # df Join
-df.join(df_EKKO.set_index('LIFNR'), on = 'LIFNR')
+# how : {'left', 'right', 'outer', 'inner'}, default: 'left'
+df1.join(df2.set_index('KEY'), on = 'KEY', how = 'left')
+
 ############################ numpy ########################################################
 # y 1d array 
 # where(cond, ture value, false value)
