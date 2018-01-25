@@ -76,6 +76,9 @@ df = df.drop(idx)
 
 # 字串取代
 df = df.replace("abc","ABC")
+
+#字串前輟補0
+df['BANKL'].apply(lambda x: x.zfill(15))
 ############################ numpy ########################################################
 # y 1d array 
 # where(cond, ture value, false value)
