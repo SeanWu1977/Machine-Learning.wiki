@@ -80,7 +80,15 @@ df = df.drop(idx)
 df = df.replace("abc","ABC")
 
 #字串前輟補0
-df['BANKL'].apply(lambda x: x.zfill(15))
+df['Col'].apply(lambda x: x.zfill(15))
+df.Col.apply(lambda x: x.zfill(15))
+
+#字串前輟去0
+df.col.str.lstrip('0')
+df['col'].str.lstrip('0')
+
+# df Join
+df.join(df_EKKO.set_index('LIFNR'), on = 'LIFNR')
 ############################ numpy ########################################################
 # y 1d array 
 # where(cond, ture value, false value)
