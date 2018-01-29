@@ -92,7 +92,10 @@ df['col'].str.lstrip('0')
 df1.join(df2.set_index('KEY'), on = 'KEY', how = 'left')
 
 # dataframe 轉一維 
-df1_n1.values.flatten()
+df.values.flatten()
+
+# reverse column
+df[df.columns[::-1]]
 ############################ numpy ########################################################
 # y 1d array 
 # where(cond, ture value, false value)
