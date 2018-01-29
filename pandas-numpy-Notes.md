@@ -91,6 +91,8 @@ df['col'].str.lstrip('0')
 # how : {'left', 'right', 'outer', 'inner'}, default: 'left'
 df1.join(df2.set_index('KEY'), on = 'KEY', how = 'left')
 
+# dataframe 轉一維 
+df1_n1.values.flatten()
 ############################ numpy ########################################################
 # y 1d array 
 # where(cond, ture value, false value)
