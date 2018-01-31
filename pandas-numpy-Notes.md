@@ -170,4 +170,6 @@ plt.ylim(0.0, 1.0)  # 設定 y 軸最小/最大刻度
 fig = plt.figure(num = 'test', figsize = (10, 10)) # 設定圖案標題 (like : program name on top of program screen)，大小(英寸)
 ax = plt.subplot(111) # 同plt.subplot(1, 1, 1) ==> (row, col, plot index)
 
+# 畫長條圖
+plt.bar(X,Y,color='lightblue',align='center')
 ```
