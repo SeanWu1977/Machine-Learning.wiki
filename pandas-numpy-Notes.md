@@ -89,7 +89,7 @@ df['col'].str.lstrip('0')
 
 # df Join
 # how : {'left', 'right', 'outer', 'inner'}, default: 'left'
-# df1 left join df2
+# df2 left join df1
 df1.join(df2.set_index('KEY'), on = 'KEY', how = 'left')
 
 # dataframe 轉一維 
@@ -97,6 +97,10 @@ df.values.flatten()
 
 # reverse column
 df[df.columns[::-1]]
+
+# select column
+newdf = df[df.columns[2:4]]
+df1 = df[['b', 'c']]
 ############################ numpy ########################################################
 # y 1d array 
 # where(cond, ture value, false value)
