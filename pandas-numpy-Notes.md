@@ -89,6 +89,7 @@ df['col'].str.lstrip('0')
 
 # df Join
 # how : {'left', 'right', 'outer', 'inner'}, default: 'left'
+# df1 left join df2
 df1.join(df2.set_index('KEY'), on = 'KEY', how = 'left')
 
 # dataframe 轉一維 
