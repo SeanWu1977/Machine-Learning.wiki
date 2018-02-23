@@ -40,7 +40,8 @@ xls = pd.ExcelFile("file_path")
 # 讀取sheet1並轉成dataframe
 sheet1 = xls.parse("Sheet1")
 
-
+# 檢查欄位是否存在於dataframe
+if 'col_name' in df.columns:
 
 # dataframe 轉 array (pandas to numpy,沒有rol_index & col_index, 變成 numpy 的 array)
 df.values
