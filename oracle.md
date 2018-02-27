@@ -12,3 +12,4 @@
 <br>
 <br>有關於目前Oracle instance中有多少Process，可以用以下的SQL抓取： 
 <br>Select count(*) from v$process 
+<br>refer to: [reference](http://www.runpc.com.tw/content/content.aspx?id=106696)
