@@ -102,6 +102,9 @@ df[df.columns[::-1]]
 # select column
 newdf = df[df.columns[2:4]]
 df1 = df[['b', 'c']]
+
+# column rename
+df.rename(columns={'OBJECTID':'PR'}, inplace=True)
 ############################ numpy ########################################################
 # y 1d array 
 # where(cond, ture value, false value)
