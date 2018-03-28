@@ -108,6 +108,9 @@ df1 = df[['b', 'c']]
 
 # column rename
 df.rename(columns={'OBJECTID':'PR'}, inplace=True)
+
+# sort df
+df.sort_values(['a', 'b'], ascending=[True, False])
 ############################ numpy ########################################################
 # y 1d array 
 # where(cond, ture value, false value)
