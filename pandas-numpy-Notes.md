@@ -125,12 +125,16 @@ for i in df.index:
 
 # dataframe to excel(with template)
 from openpyxl.utils.dataframe import dataframe_to_rows
-rows = dataframe_to_rows(df)
+rows = dataframe_to_rows(df)  # convert a dataframe into a worksheet
+wb= openpyxl.load_workbook('H:/template.xlsx')
+sheet = wb.get_sheet_by_name('spam')
+sheet.title = 'df data'
 
-for r_idx, row in enumerate(rows, 1):
-    for c_idx, value in enumerate(row, 1):
+for r_idx, row in enumerate(rows, 1): # loop each row ,enumerate(list, start-index)
+    for c_idx, value in enumerate(row, 1): # loop each column in one row  ,enumerate(list, start-index)
          ws.cell(row=r_idx, column=c_idx, value=value)
 
+wb.save('H:/df_out.xlsx')
 ############################ numpy ########################################################
 # y 1d array 
 # where(cond, ture value, false value)
