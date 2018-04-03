@@ -111,6 +111,18 @@ df.rename(columns={'OBJECTID':'PR'}, inplace=True)
 
 # sort df
 df.sort_values(['a', 'b'], ascending=[True, False])
+
+# read excel
+import pandas as pd
+from pandas import ExcelWriter
+from pandas import ExcelFile 
+df = pd.read_excel('File.xlsx', sheetname='Sheet1')
+
+df['col_name'] # list
+for i in df.index:
+    print(df['col_name'][i])
+
+
 ############################ numpy ########################################################
 # y 1d array 
 # where(cond, ture value, false value)
