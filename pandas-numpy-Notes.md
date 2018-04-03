@@ -123,6 +123,14 @@ for i in df.index:
     print(df['col_name'][i])
 
 
+# dataframe to excel(with template)
+from openpyxl.utils.dataframe import dataframe_to_rows
+rows = dataframe_to_rows(df)
+
+for r_idx, row in enumerate(rows, 1):
+    for c_idx, value in enumerate(row, 1):
+         ws.cell(row=r_idx, column=c_idx, value=value)
+
 ############################ numpy ########################################################
 # y 1d array 
 # where(cond, ture value, false value)
