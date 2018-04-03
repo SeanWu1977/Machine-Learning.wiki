@@ -1,0 +1,49 @@
+############################ numpy ########################################################
+# y 1d array 
+# where(cond, ture value, false value)
+np.where(y == ' ' ,-1 , 1)
+# 刪除重覆值 like sql distinct
+np.unique(y)
+# 將y轉為1維陣列
+y.ravel()
+# 產生一陣列最小值為n, 最大值不可超過m, n(next) = n(pre) + resolution 
+np.arrange(n,m,resolution)
+# 產生有x個值的均等陣列，最小值為n, 最為m ，前值與後值差相同
+np.linspace(n,m,num=x)
+# 用x,y此兩個一維陣列產生x,y矩陣
+x = [1, 2, 3]
+y = [0, 1]
+# 可看成以下2維陣列
+# 1,0  2,0  3,0
+# 1,1  2,1  3,1
+vx,vy = meshgrid(x,y)
+vx = [[1, 2, 3], [1, 2, 3]]  # 把2維陣列的x值取出成為vx陣列
+vy = [[0, 0, 0], [1, 1, 1]]  # 把2維陣列的y值取出成為vy陣列
+
+# 陣列合併
+np.array([A, B])
+np.vstack((A, B))
+A = np.array([1,1,1])
+B = np.array([2,2,2])
+# 以上兩個指令會產生相同結果
+array([[1, 1, 1],
+       [2, 2, 2]])
+np.hstack((A, B))
+array([1, 1, 1, 2, 2, 2])
+
+
+
+# 陣列隨機排序
+np.random.seed(n)  #當n相同，random結果會相同 
+r=np.random.permutation(n) #傳回0~(n-1)隨機排序陣列 
+RX=X[r]  #回傳依r所指定的順序陣列 
+
+
+# 將多維陣列轉為1維陣列
+x.ravel()  
+
+# 看陣列長像
+x.shape  回傳list為每一維度的長度(d1, d2, ...)
+
+
+
