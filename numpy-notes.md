@@ -1,5 +1,4 @@
 ``` python 
-############################ numpy ########################################################
 # y 1d array 
 # where(cond, ture value, false value)
 np.where(y == ' ' ,-1 , 1)
