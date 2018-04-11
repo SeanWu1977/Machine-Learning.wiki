@@ -46,6 +46,16 @@ x.ravel()
 # 看陣列長像
 x.shape  回傳list為每一維度的長度(d1, d2, ...)
 
+# 矩陣內積
+a = numpy.array([1,2])
+array([1, 2])
 
+b = numpy.array([[1,3],[2,4]]) 
+array([[1, 3],
+       [2, 4]])
+
+numpy.dob(a,b)
+array([ 5, 11])
+# 概念， x軸乘y軸
 
 ```
