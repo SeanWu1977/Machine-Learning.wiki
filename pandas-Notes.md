@@ -12,8 +12,8 @@ city = ["TW", "BJ", "TK", "SF", "NY", "KH"]
 # col2的資料
 amount = [30, 12, 6, 31, 44, 15]
 # combine with column name
-dict = {"city ": city ,
-        "amount ": amount 
+dict = {"city": city ,
+        "amount": amount 
        }
 # 將dictionary 轉 dataframe
 df = pd.DataFrame(dict)
