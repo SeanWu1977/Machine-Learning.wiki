@@ -138,4 +138,5 @@ wb.save('H:/df_out.xlsx')
 
 
 # datafram to list
-orglist = df_o['BELNR'].tolist()
+df['column_name'].tolist()  #one column
+df.values.tolist() #list of lists
