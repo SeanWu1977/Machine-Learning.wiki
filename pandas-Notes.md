@@ -135,3 +135,7 @@ for r_idx, row in enumerate(rows, 1): # loop each row ,enumerate(list, start-ind
          ws.cell(row=r_idx, column=c_idx, value=value)
 
 wb.save('H:/df_out.xlsx')
+
+
+# datafram to list
+orglist = df_o['BELNR'].tolist()
