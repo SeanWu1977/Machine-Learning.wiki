@@ -33,10 +33,12 @@
 
 ### list comprehensions 
 > [x for x in S if x % 2 == 0] <BR>
-> 對每一個 x 而言， 只有x % 2 == 0 時回傳x至list
+> 對每一個 x 而言， 只有x % 2 == 0 時回傳x至list<BR>
 > 輸入長度 >= 輸出長度
 
 ### 關於class變數
-> 新instance之變數再還沒操作時，會參照class的預設值
-> class的值變動，instance之變數就會變動，直到class對該變數設定時才會與class的值脫離
-> 此時class變數怎麼改，instance變數都不會影響
+> 新instance之變數再還沒操作時，會參照class的預設值。<BR>
+> 此時class的值變動，instance之變數就會變動。<BR>
+> <BR>
+> 當instance對該變數進行變動時，該變數才會與class的值脫離。<BR>
+> 此時class變數怎麼改，instance變數都不會影響<BR>
