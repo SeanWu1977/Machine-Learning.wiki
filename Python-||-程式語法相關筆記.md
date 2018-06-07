@@ -42,3 +42,6 @@
 > <BR>
 > 當instance對該變數進行變動時，該變數才會與class的值脫離。<BR>
 > 此時class變數怎麼改，instance變數都不會影響<BR>
+> <BR>
+> 用法：可對所有該class的instance同時變動該變數的值，達到統一值。<br>
+> 
