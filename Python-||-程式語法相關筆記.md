@@ -49,17 +49,17 @@
 > <BR>
 
 ### dictionary
-> function(**kwargs)<BR>
-> 呼叫時 function(a=123, b=444)<BR>
-> kwargs = {'a':123,'b':444}<BR>
-> <BR>
-> 參數預設值用法:<BR>
-> option= {'prot': 21, 'ip': '10.0.1.2', 'uaer': 'sean'}  # 此為預設值<BR>
-> 呼叫時  function(port=123, pwd=444)<BR>
-> 此時  kwargs = {'prot': 123, 'pwd': 444}<BR>
-> option.update(kwargs) 用此方法即可更新option的值<BR>
-> 注意pwd原本並不存在，但update後，會產生此key,value<BR>
-> option 此時為 {'prot': 123, 'ip': '10.0.11.2', 'uaer': 'sean',** 'pwd': 444**}<BR>
-> <BR>
-> <BR>
+    function(**kwargs)<BR>
+    # 呼叫時 function(a=123, b=444)
+    kwargs = {'a':123,'b':444}
+    
+    # 參數預設值用法:
+    option= {'prot': 21, 'ip': '10.0.1.2', 'uaer': 'sean'}  # 此為預設值
+    # 呼叫  
+    function(port=123, pwd=444)
+    # 此時  kwargs = {'prot': 123, 'pwd': 444}
+    option.update(kwargs) #用此方法即可更新option的值
+    # 注意pwd原本並不存在，但update後，會產生此key,value
+    option 此時為 {'prot': 123, 'ip': '10.0.11.2', 'uaer': 'sean',** 'pwd': 444**}
+
 
