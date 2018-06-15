@@ -61,5 +61,15 @@
     option.update(kwargs) #用此方法即可更新option的值
     # 注意pwd原本並不存在，但update後，會產生此key,value
     option 此時為 {'prot': 123, 'ip': '10.0.11.2', 'uaer': 'sean',** 'pwd': 444**}
+    
+    def fun(arg1,arg2,arg3='three'):
+    
+    args1 = (1,3,4)
+    fun(*args1)
+    # 則 arg1 =1, arg2=2, arg3=3
+    option= {'arg1': 21, 'arg2': '10.0.1.2'}
+    fun(**option)
+     # 則 arg1 =21, arg2='10.0.1.2', arg3='three'
+    
 
 
