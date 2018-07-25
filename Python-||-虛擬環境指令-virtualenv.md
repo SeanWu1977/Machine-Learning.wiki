@@ -22,12 +22,12 @@
     * pandas 提供資料格式(Data Frame)來進行分析資料<br />
  
 
-# Virtualenvwrapper
+# Virtualenvwrapper<br />
 
- `mkvirtualenv atenweb
- `lsvirtualenv    # list env
- `rmvirtualenv  [environment_name]  # delete env
- `cpvirtualenv  [environment_name]	# clone env
- `workon  [environment_name]	# active env
- `deactivate                     # leave
+ `mkvirtualenv atenweb<br />
+ `lsvirtualenv    # list env<br />
+ `rmvirtualenv  [environment_name]  # delete env<br />
+ `cpvirtualenv  [environment_name]	# clone env<br />
+ `workon  [environment_name]	# active env<br />
+ `deactivate                     # leave<br />
 
