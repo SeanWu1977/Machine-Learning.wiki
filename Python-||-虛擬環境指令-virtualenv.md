@@ -24,10 +24,10 @@
 
 # Virtualenvwrapper<br />
 
- `mkvirtualenv atenweb<br />
- `lsvirtualenv    # list env<br />
- `rmvirtualenv  [environment_name]  # delete env<br />
- `cpvirtualenv  [environment_name]	# clone env<br />
- `workon  [environment_name]	# active env<br />
- `deactivate                     # leave<br />
+ `mkvirtualenv atenweb` <br />
+ `lsvirtualenv`    # list env <br />
+ `rmvirtualenv  [environment_name]`  # delete env <br />
+ `cpvirtualenv  [environment_name]`	# clone env <br />
+ `workon  [environment_name]`	# active env <br />
+ `deactivate `                    # leave <br /> 
 
