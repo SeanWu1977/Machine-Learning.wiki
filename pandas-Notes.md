@@ -72,7 +72,7 @@ df.reset_index(drop=True)
 
 # loop dataframe
 for idx,v in df.iterrows():
-  v[0] # 取第一欄位值 
+  v[0] # 取第一欄位值  or v['col_name']
 
 # 刪除row by index
 df = df.drop(idx)
