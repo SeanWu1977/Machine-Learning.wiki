@@ -49,6 +49,9 @@
 > <BR>
 
 ### dictionary
+    for key in dict: # key 是key值
+    for key, value in dict.items(): # key 是key值, value是值
+
     function(**kwargs)<BR>
     # 呼叫時 function(a=123, b=444)
     kwargs = {'a':123,'b':444}
