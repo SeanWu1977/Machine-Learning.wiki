@@ -1,3 +1,17 @@
+### check variable exist
+    check local variable:
+    if 'Var' in locals():
+      # Var exists.
+
+   check global variable:
+    if Var' in globals():
+      # Var exists.
+
+    an object has an attribute:
+    if hasattr(obj, 'attr_name'):
+      # obj.attr_name exists.
+    if hasattr(self, 'attr_name'):
+
 ### 傳回 list 中，大於10的項目。(回傳為一list, 因為[ ] 在外層。)
 > `[x for x in <list> if x > 10]`
 
