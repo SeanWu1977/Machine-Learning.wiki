@@ -1,13 +1,13 @@
 ### check variable exist
-    check local variable:
+    * check local variable:
     if 'Var' in locals():
       # Var exists.
 
-   check global variable:
+    * check global variable:
     if Var' in globals():
       # Var exists.
 
-    an object has an attribute:
+    * an object has an attribute:
     if hasattr(obj, 'attr_name'):
       # obj.attr_name exists.
     if hasattr(self, 'attr_name'):
