@@ -8,8 +8,9 @@
 
     '{:%Y-%m-%d %H:%M:%S.%s}'.format(datetime.now())
     f'{datetime.now():%Y-%m-%d %H:%M:%S.%s}'
-    參閱 https://wxnacy.com/2018/01/03/python-format/
-
+    參閱  [1] https://wxnacy.com/2018/01/03/python-format/
+         [2] https://pyformat.info/
+         [3] https://www.python.org/dev/peps/pep-0498/
 ### check variable exist
     * check local variable:
     if 'Var' in locals():
