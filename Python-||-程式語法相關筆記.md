@@ -1,7 +1,14 @@
 ### 快速寫法
     * 如a為False or None，則c = 10( 同 if a then a else 10), 用於指定初始值(function輸入參數預設為None or False)
     c = a or 10
+    
+    * format 新寫法 f-string
+    '5*3={}'.format(5*3)
+    f'5*3={5*3}'  #速度較format快 (python 3.6以上支援)
 
+    '{:%Y-%m-%d %H:%M:%S.%s}'.format(datetime.now())
+    f'{datetime.now():%Y-%m-%d %H:%M:%S.%s}'
+    參閱 https://wxnacy.com/2018/01/03/python-format/
 
 ### check variable exist
     * check local variable:
