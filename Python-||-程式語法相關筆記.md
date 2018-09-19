@@ -1,3 +1,8 @@
+### 快速寫法
+    * 如a沒有值，則c = 10( 同 if a then a else 10)
+    c = a or 10
+
+
 ### check variable exist
     * check local variable:
     if 'Var' in locals():
