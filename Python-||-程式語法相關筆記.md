@@ -1,4 +1,8 @@
 ### 快速寫法
+    b'afdasf' == 'afdasf'.encode('ascii')
+
+
+### 快速寫法
     * 如a為False or None，則c = 10( 同 if a then a else 10), 用於指定初始值(function輸入參數預設為None or False)
     c = a or 10
     
