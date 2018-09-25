@@ -10,6 +10,12 @@
     '5*3={}'.format(5*3)
     f'5*3={5*3}'  #速度較format快 (python 3.6以上支援)
 
+    width = 10
+    precision = 4
+    value = decimal.Decimal("12.34567")
+    f"result: {value:{width}.{precision}}"  # nested fields
+    'result:      12.35'
+
     '{:%Y-%m-%d %H:%M:%S.%f}'.format(datetime.now())
     f'{datetime.now():%Y-%m-%d %H:%M:%S.%f}'
     參閱  [1] https://wxnacy.com/2018/01/03/python-format/
