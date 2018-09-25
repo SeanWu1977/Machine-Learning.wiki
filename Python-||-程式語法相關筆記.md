@@ -10,8 +10,8 @@
     '5*3={}'.format(5*3)
     f'5*3={5*3}'  #速度較format快 (python 3.6以上支援)
 
-    '{:%Y-%m-%d %H:%M:%S.%s}'.format(datetime.now())
-    f'{datetime.now():%Y-%m-%d %H:%M:%S.%s}'
+    '{:%Y-%m-%d %H:%M:%S}'.format(datetime.now())
+    f'{datetime.now():%Y-%m-%d %H:%M:%S}'
     參閱  [1] https://wxnacy.com/2018/01/03/python-format/
          [2] https://pyformat.info/
          [3] https://www.python.org/dev/peps/pep-0498/
