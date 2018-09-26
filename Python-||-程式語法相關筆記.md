@@ -56,6 +56,13 @@
 > zip(x,y) = [(1,5),(2,6),(3,7),(4,8)]
 
 
+### map用法
+    map(object.method, objectlist)
+    #objectlist內每一個object執行method
+    list(map(object.method, objectlist))
+    #objectlist內每一個object執行method後，顯示回傳值
+    
+
 
 ### python 內積 (2,3較好)
 >1. `sum([x*y for i,j in zip(x,y)])` <BR>
