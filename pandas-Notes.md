@@ -57,6 +57,11 @@ df.head(n)
 df.tail(n)
 # 讀取col0 大於 100 的記錄
 df[df.col0 > 100]
+df[(df.col0 > 100) & (df.col0 < 200)]
+
+# 去重覆
+df_user.drop_duplicates(inplace=True)
+df_user.drop_duplicates(subset = [column list] ,inplace=True)
 
 # .loc .iloc .ix
 # n:m ==> n ~ m-1
