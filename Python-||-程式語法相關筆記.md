@@ -1,3 +1,7 @@
+### 補0
+    '{:0>2}'.format(5) 左邊  -> 05
+    '{:0<2}'.format(5) 右邊  -> 50
+
 ### 快速寫法
     b'afdasf' == 'afdasf'.encode('ascii')
 
