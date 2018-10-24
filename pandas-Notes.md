@@ -109,8 +109,9 @@ df['col'].str.lstrip('0')
 # df2 left join df1
 df1.join(df2.set_index('KEY'), on = 'KEY', how = 'left')
 
-# df2 left join df1 , 可用於key column名稱不同
+# df2 left join df1 , 可用於key/column名稱不同
 df = pd.merge(df1, df2 , how = 'left', left_on=['PO'], right_on=['PO'])
+df1.merge(df2, left_on = 'KUNNR', right_index=True ,how='left')
 
 # dataframe 轉一維 
 df.values.flatten()
