@@ -125,6 +125,7 @@ df1 = df[['b', 'c']]
 
 # column rename
 df.rename(columns={'OBJECTID':'PR'}, inplace=True)
+df.columns =['OBJECTID','PR']
 
 # sort df
 df.sort_values(['a', 'b'], ascending=[True, False])
