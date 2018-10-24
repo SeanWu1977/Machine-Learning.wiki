@@ -32,7 +32,8 @@ df=pd.read_csv(StringIO(csv_data))
 #回傳dataframe, 結果為每個欄位是否為null(true/false)
 df.isnull
 
-
+# groupby 和 以及 不同值
+c = df.groupby('KUNNR').agg({'price': np.sum, 'VBELN': pd.Series.nunique})
 
 
 # 讀取xls，結果會是sheet
