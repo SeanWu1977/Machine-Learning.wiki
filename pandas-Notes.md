@@ -4,6 +4,14 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 ############################ pandas ########################################################
+
+# slicen
+[n:m] = 從index n 取到 index m-1
+[n:-m] = 從index n 取到 index (len(x)-1)-1
+[n:m:s] = [start:end:step]  從index n 取到 index m-1 每次加s
+[::s] = [start:end:step]  n,m 空白表示0:m+1 ==> 取全部
+[::-s] = [start:end:step]  從index m 取到 index -1 每次少s
+
 # ignore warning message : A value is trying to be set on a copy of a slice from a DataFrame
 pd.options.mode.chained_assignment = None
 
