@@ -60,6 +60,6 @@ array([ 5, 11])
 # 改變形狀
 x = x.reshape((6, 1))
 
-# (a,b)-->(b,a)
+# value(x,y) => value(y,x), 即左上右下對摺 或 是row -> column, column -> row
 x = np.transpose(x)
 ```
