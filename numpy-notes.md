@@ -53,8 +53,13 @@ b = numpy.array([[1,3],[2,4]])
 array([[1, 3],
        [2, 4]])
 
-numpy.dob(a,b)
+numpy.dot(a,b) or a.dot(b)
 array([ 5, 11])
 # 概念， x軸乘y軸
 
+# 改變形狀
+x = x.reshape((6, 1))
+
+# (a,b)-->(b,a)
+x = np.transpose(x)
 ```
