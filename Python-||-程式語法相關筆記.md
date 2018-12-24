@@ -122,5 +122,14 @@
     fun(**option)
      # 則 arg1 =21, arg2='10.0.1.2', arg3='three'
     
+# dict get 用法
+    name_for_userid = {
+        382: "Alice",
+        590: "Bob",
+        951: "Dilbert",
+    }
 
+    def greeting(userid):
+        return "Hi %s!" % name_for_userid.get(userid, "there")
+    # 沒找到key回傳的value為"there"
 
