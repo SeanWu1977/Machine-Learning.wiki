@@ -31,3 +31,13 @@
  `workon  [environment_name]`	# active env <br />
  `deactivate `                    # leave <br /> 
 
+
+# addition
+ `virtualenv --system-site-packages venv  (會把本機安裝的package一併安裝於venv)
+ `virtualenv -p /usr/bin/python2.7 venv (可指定安裝python版本安裝於venv)
+ `  -p PYTHON_EXE, --python=PYTHON_EXE
+ `                        The Python interpreter to use, e.g.,
+ `                        --python=python2.5 will use the python2.5 interpreter
+ `                        to create the new environment.  The default is the
+ `                        interpreter that virtualenv was installed with
+ `                        (c:\python36\python.exe)
