@@ -33,11 +33,13 @@
 
 
 # addition
- `virtualenv --system-site-packages venv  (會把本機安裝的package一併安裝於venv) <br />
- `virtualenv -p /usr/bin/python2.7 venv (可指定安裝python版本安裝於venv) <br />
- `  -p PYTHON_EXE, --python=PYTHON_EXE <br />
- `                        The Python interpreter to use, e.g., <br />
- `                        --python=python2.5 will use the python2.5 interpreter <br />
- `                        to create the new environment.  The default is the <br />
- `                        interpreter that virtualenv was installed with <br />
- `                        (c:\python36\python.exe) <br />
+```
+virtualenv --system-site-packages venv  (會把本機安裝的package一併安裝於venv) 
+virtualenv -p /usr/bin/python2.7 venv (可指定安裝python版本安裝於venv) 
+  -p PYTHON_EXE, --python=PYTHON_EXE
+                        The Python interpreter to use, e.g., 
+                       --python=python2.5 will use the python2.5 interpreter 
+                        to create the new environment.  The default is the 
+                        interpreter that virtualenv was installed with
+                       (c:\python36\python.exe)
+```
