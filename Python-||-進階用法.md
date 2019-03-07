@@ -28,29 +28,41 @@ def Star(color):
 # 傳入參數用**kwargs 或 *args
 
 class Main():
-	
-	def a(self, *args):
-		str = 'run function a '
-		if len(args) > 0 :
-			str += args[0]
-		print(str)
-	
-	def b(self, *args):
-		print('run function b' + args[0])
-	
-	def error(self, *args):
-		print('run function other')
-	
-	def dispatch(self, fun, *args):
-		_fun = getattr(self, fun, self.error)
-		return _fun(*args)
+    
+    def a(self, *args, **kwargs):
+        str = 'run function a. '
+        if len(args) > 0 :
+            for l in args:
+                str += l + ','
+        if len(kwargs) > 0 :
+            print(kwargs)
+            for k,v in kwargs.items(): 
+                str += "k:{}, v:{} ".format(k,v)
+        print(str)
+    
+    def b(self, *args, **kwargs):
+        print('run function b' + args[0])
+    
+    def error(self, *args, **kwargs):
+        print('run function other')
+    
+    def dispatch(self, fun, *args, **kwargs):
+        _fun = getattr(self, fun, self.error)
+        return _fun(*args, **kwargs)
 
 
->>> a=Main()
->>> a.dispatch('asdf')
+a=Main()
+a.dispatch('a')
+dic = {'a':'asdf','b':'4532'}
+lis = ['l1','l2']
+a.dispatch('d')
+a.dispatch('a','l1','l2')
+a.dispatch('a', a='asdf',b='4532')
+
+
+run function a. 
 run function other
->>> a.dispatch('a')
-run function a
->>> a.dispatch('a', 'sean')
-run function a sean
+run function a. l1,l2,
+{'a': 'asdf', 'b': '4532'}
+run function a. k:a, v:asdf k:b, v:4532 
 ```
