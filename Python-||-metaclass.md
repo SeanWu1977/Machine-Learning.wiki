@@ -87,11 +87,12 @@ class Model(dict, metaclass=ModelMetaclass):
         fields = []
         params = []
         args = []
-        print(self)
+        # 用定義好的欄位跟輸入的值比較，只取有用的
         for k, v in self.__mappings__.items():
             fields.append(v.name)
             params.append('?')
-            args.append(getattr(self, k, None))
+            args.append(getattr(self, k, None)) # 比較定義值與__setattr__(self, key, value) 產生出來的值
+
         sql = 'insert into %s (%s) values (%s)' % (self.__table__, ','.join(fields), ','.join(params))
         print('SQL: %s' % sql)
         print('ARGS: %s' % str(args))
@@ -99,6 +100,7 @@ class Model(dict, metaclass=ModelMetaclass):
   
 class User(Model):
     # 定义类的属性到列的映射：
+    # 即定義有用的欄位
     id = IntegerField('id')
     name = StringField('username')
     email = StringField('email')
