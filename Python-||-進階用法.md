@@ -25,16 +25,25 @@ def Star(color):
 ```python
 # 利用getattr抓取要執行的function
 # 並於return時執行(只要加()就會執行，如不加則會傳會function)
-class Main():	
-	def a(self):
-		print('run function a')	
-	def b(self):
-		print('run function b')	
-	def error(self):
-		print('run function other')	
-	def dispatch(self, fun):
+# 傳入參數用**kwargs 或 *args
+
+class Main():
+	
+	def a(self, *args):
+		str = 'run function a '
+		if len(args) > 0 :
+			str += args[0]
+		print(str)
+	
+	def b(self, *args):
+		print('run function b' + args[0])
+	
+	def error(self, *args):
+		print('run function other')
+	
+	def dispatch(self, fun, *args):
 		_fun = getattr(self, fun, self.error)
-		return _fun()
+		return _fun(*args)
 
 
 >>> a=Main()
@@ -42,4 +51,6 @@ class Main():
 run function other
 >>> a.dispatch('a')
 run function a
+>>> a.dispatch('a', 'sean')
+run function a sean
 ```
