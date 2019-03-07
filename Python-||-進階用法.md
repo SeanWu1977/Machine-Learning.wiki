@@ -53,8 +53,6 @@ class Main():
 
 a=Main()
 a.dispatch('a')
-dic = {'a':'asdf','b':'4532'}
-lis = ['l1','l2']
 a.dispatch('d')
 a.dispatch('a','l1','l2')
 a.dispatch('a', a='asdf',b='4532')
