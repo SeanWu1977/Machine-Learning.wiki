@@ -64,3 +64,30 @@ run function a. l1,l2,
 {'a': 'asdf', 'b': '4532'}
 run function a. k:a, v:asdf k:b, v:4532 
 ```
+
+# class / static method
+```python
+class Father():
+    @staticmethod
+    def hello(name):
+        print('hello!')
+    @classmethod
+    def sayhello(cls, name):
+        if cls.__name__ == 'Son':
+            print('Hi boy' + name)
+        if cls.__name__ == 'Daughter':
+            print('Hi girl' + name) 
+
+class Son(Father):
+    pass
+
+class Daughter(Father):
+    pass
+        
+Son.sayhello('sean')
+Daughter.sayhello('marry')
+
+>>> Hi boy sean
+>>> Hi girl marry
+
+```
