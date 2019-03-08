@@ -72,6 +72,7 @@ class Model(dict, metaclass=ModelMetaclass):
 
     def __init__(self, **kw):
         super(Model, self).__init__(**kw)
+        # 因繼承dict，所以用(k=v,k=v)會轉成{'k':v,'k':v}
 
     def __getattr__(self, key):
         try:
@@ -108,6 +109,7 @@ class User(Model):
 
 
 u = User(id=12345, name='Michael', email='test@orm.org', password='my-pwd')
+# 因繼承dict，所以用(k=v,k=v)會轉成{'k':v,'k':v}
 # 這些初始值設定跟User定義的id,name,email,password無關
 
 ```
