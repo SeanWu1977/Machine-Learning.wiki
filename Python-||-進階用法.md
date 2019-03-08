@@ -21,6 +21,38 @@ def Star(color):
 >>> Star("red")  # Star = ChrismasTree(Star)
 ```
 
+```
+
+#decorator指標 --> function(fun)
+def decorator(fun):
+    def my_wrap(*args, **kwargs):
+        print('decorator' )
+        fun(*args, **kwargs)
+    return my_wrap
+
+
+#funcA指標 --> function(name)
+@decorator
+def funcA(name):
+    print('function A {}'.format(name))
+ 
+# decorator --> function(funcA指標)  
+# return my_wrap指標
+# my_wrap指標 -> function(*args, **kwargs):
+        #        print('decorator' )
+        #        funcA指標 (*args, **kwargs)
+
+# funcA指標  --> function(*args, **kwargs):
+        #        print('decorator' )
+        #        funcA(*args, **kwargs)
+
+funcA('Sean2')  #  my_wrap('Sean2') 
+                #  只是在執行fun(*args, **kwargs)
+                #  會執行fun指標(即funcA)實際指的位置
+
+```
+
+
 # Dispatch
 ```python
 # 利用getattr抓取要執行的function
