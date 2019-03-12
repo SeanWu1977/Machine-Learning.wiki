@@ -40,32 +40,32 @@
     if hasattr(self, 'attr_name'):
 
 ### 物件@property and __setattr__
-class test1():
-    def __init__(self):
-        self._foo = None  # 會直接call __setattr__ 
+    class test1():
+        def __init__(self):
+            self._foo = None  # 會直接call __setattr__ 
 
-    @property
-    def foo(self):   # foo為固定名稱，實際是存_foo
-        return self._foo   
+        @property
+        def foo(self):   # foo為固定名稱，實際是存_foo
+            return self._foo   
  
-    @foo.setter      # foo為之前設定的名稱,不可改
-    def foo(self,value):  # foo為之前設定的名稱,不可改
-        print("org foo {}".format(self._foo))
-        self._foo = value
-        print("new foo {}".format(self._foo))
+        @foo.setter      # foo為之前設定的名稱,不可改
+        def foo(self,value):  # foo為之前設定的名稱,不可改
+            print("org foo {}".format(self._foo))
+            self._foo = value
+            print("new foo {}".format(self._foo))
 
-    def __getattribute__(self,name): #不管訪問的屬性存不存在都會被執行()
-        ...
+        def __getattribute__(self,name): #不管訪問的屬性存不存在都會被執行()
+            ...
 
-    def __setattr__(self,name, value): #注意有用@property時，要用super().__setattr__(name, value)才能呼叫到
-        if name != 'foo':
-            self.__dict__[name] = value
-            print("self.{} = {}".format(name,value))
-        else:
-            super().__setattr__(name, value)
+        def __setattr__(self,name, value): #注意有用@property時，要用super().__setattr__(name, value)才能呼叫到
+            if name != 'foo':
+                self.__dict__[name] = value
+                print("self.{} = {}".format(name,value))
+            else:
+                super().__setattr__(name, value)
      
-    def __getattr__(self,name): #在訪問的屬性不存在时才會被執行()，會在__getattribute__後執行
-        print("no value")
+        def __getattr__(self,name): #在訪問的屬性不存在时才會被執行()，會在__getattribute__後執行
+            print("no value")
 
 ### 傳回 list 中，大於10的項目。(回傳為一list, 因為[ ] 在外層。)
 > `[x for x in <list> if x > 10]`
