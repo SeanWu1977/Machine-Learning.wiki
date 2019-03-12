@@ -67,6 +67,15 @@
         def __getattr__(self,name): #在訪問的屬性不存在时才會被執行()，會在__getattribute__後執行
             print("no value")
 
+### class 中，變數前加__即為私有變數，外部不能呼叫
+    class test1():
+        def __init__(self):
+            self.__foo = 'a'
+
+    a = test1()
+    print(a.__foo)  # 會有AttributeError: 'test1' object has no attribute '__foo'
+    print(a._test1__foo) # 就可以破解了，但一般不會去用這種方式存取(開發者有一定目的才會使用__)
+    
 ### 傳回 list 中，大於10的項目。(回傳為一list, 因為[ ] 在外層。)
 > `[x for x in <list> if x > 10]`
 
