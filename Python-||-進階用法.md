@@ -51,8 +51,32 @@ funcA('Sean2')  #  my_wrap('Sean2')
                 #  會執行fun指標(即funcA)實際指的位置
 
 ```
+``` python
+# 類別中用decorator傳self
+    def LoginRequire(func):
+        # *args[0] --> self
+        def in_wrap(*args, **kwargs):
+            args[0].statusbarmsg(args[0])
+            login = args[0]._login
+            if login:
+                out = func(args[0])
+            else:
+                args[0].statusbarmsg('E','請先登入系統')
 
+        return in_wrap    
 
+    @LoginRequire
+    def ActionSearch(self):
+        print('search')
+
+    def statusbarmsg(self, type='N', msg=''):
+        if type == 'E':
+            self.statusbar.setStyleSheet("background-color: red");
+        else:
+            self.statusbar.setStyleSheet("background-color: ");
+        
+        self.statusbar.showMessage(msg)   
+```
 # Dispatch
 ```python
 # 利用getattr抓取要執行的function
