@@ -1,4 +1,5 @@
 # Python in virtualenv
+ `pip install virutalenv`<br />
 
 1. Install Python 3.x
 2. 建立工作資料夾<br />
@@ -23,6 +24,7 @@
  
 
 # Virtualenvwrapper<br />
+ `pip install virutalenv`<br />
 
  `mkvirtualenv atenweb` <br />
  `lsvirtualenv`    # list env <br />
