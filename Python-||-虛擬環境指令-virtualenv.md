@@ -25,6 +25,7 @@
 
 # Virtualenvwrapper<br />
  `pip install virutalenv`<br />
+ `pip install virtualenvwrapper-win`  # for windows only<br /> 
 
  `mkvirtualenv atenweb` <br />
  `lsvirtualenv`    # list env <br />
