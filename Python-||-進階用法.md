@@ -146,4 +146,14 @@ Daughter.sayhello('marry')
 >>> Hi boy sean
 >>> Hi girl marry
 
+class FF:
+    @staticmethod
+    def ma(x,y):
+        return x*y
+    @classmethod
+    def rf(cls):
+        return cls.ma
+
+a = FF.rf()
+print(a(5,6))
 ```
