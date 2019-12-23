@@ -57,9 +57,18 @@ numpy.dot(a,b) or a.dot(b)
 array([ 5, 11])
 # 概念， x軸乘y軸
 
-# 改變形狀
-x = x.reshape((6, 1))
+# 改變形狀，如果值是-1，則由程式自已算
+
+x = x.reshape(6, 1)
+x = x.reshape(-1, 1)
+以上兩個結果是相同
+
 
 # value(x,y) => value(y,x), 即左上右下對摺 或 是row -> column, column -> row
 x = np.transpose(x)
+
+# 找出值不為零值的index(第一個index值為0)
+np.nonzero(x)
+# 變形(找出值為零的index)
+np.nonzero(x == 0)
 ```
