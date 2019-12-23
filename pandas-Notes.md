@@ -4,6 +4,11 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 ############################ pandas ########################################################
+# change cell value
+df.loc[0,"R"] = 3
+df.at[1,"L"] = 2
+
+
 
 # slicen
 [n:m] = 從index n 取到 index m-1
