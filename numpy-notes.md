@@ -71,4 +71,8 @@ x = np.transpose(x)
 np.nonzero(x)
 # 變形(找出值為零的index)
 np.nonzero(x == 0)
+
+# 變更值的類型
+np.array().astype("int") # float,double...
+
 ```
