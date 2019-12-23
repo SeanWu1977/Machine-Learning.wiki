@@ -75,4 +75,6 @@ np.nonzero(x == 0)
 # 變更值的類型
 np.array().astype("int") # float,double...
 
+
+# np.array().all() # 可檢查所有的值是否為 True
 ```
