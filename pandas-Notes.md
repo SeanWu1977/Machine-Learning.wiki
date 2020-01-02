@@ -3,7 +3,29 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
-############################ pandas ########################################################
+# get columns :
+
+===> Series
+df ["column1"] 
+
+===> Dataframe
+df[ ["column1", "column2" ]
+
+#get rows :
+
+===> Series
+df.iloc[n]
+
+===> Dataframe
+df.head(n)
+df.tail(n)
+df.iloc[n:m]     #n:start index(include), m: end index(exclude)
+df.iloc[n:m:s]   #n:start index(include), m: end index(exclude), s: steps
+df.iloc[n:m, x:y] 
+
+
+df.loc[]是依row的label來抓，如果沒有特別去設定，label就是0,1,2,...
+
 # change cell value
 df.loc[0,"R"] = 3
 df.at[1,"L"] = 2
