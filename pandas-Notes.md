@@ -3,6 +3,10 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
+DataFrame  1 : n Series
+Series 可以是一排 column or row
+
+
 # get columns :
 
 ===> Series
