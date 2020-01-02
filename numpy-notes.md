@@ -2,6 +2,12 @@
 # y 1d array 
 # where(cond, ture value, false value)
 np.where(y == ' ' ,-1 , 1)
+
+#### 沒有ture value, false value 時，等於 numpy.nonzero()，會回傳true的index
+np.where((pre != y_test) == True)
+
+
+
 # 刪除重覆值 like sql distinct
 np.unique(y)
 # 將y轉為1維陣列
