@@ -24,4 +24,13 @@ ax = plt.subplot(111) # 同plt.subplot(1, 1, 1) ==> (row, col, plot index)
 
 # 畫長條圖
 plt.bar(X,Y,color='lightblue',align='center')
+
+# subplot
+plt.subplot(h,w,number)
+
+(3,2,1) (3,2,2)
+(3,2,3) (3,2,4)
+(3,2,4) (3,2,6)
+
+
 ```
