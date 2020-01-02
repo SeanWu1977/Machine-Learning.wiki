@@ -81,7 +81,8 @@ np.array().astype("int") # float,double...
 # get value by index
 x = np.array(...)
 idx = [0,2,3,..]
-x[idx] ==> 得出對應idx的np.array
+x[idx] ==> 得出對應idx的np.array 
+### list就沒有此功能  ###
 
 
 ```
