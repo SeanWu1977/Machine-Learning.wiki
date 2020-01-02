@@ -8,7 +8,6 @@ DataFrame  1 : n Series
 Series 可以是一排 column or row
 
 
-
 # get columns :
 ===> Series
 df ["column1"] 
@@ -49,6 +48,22 @@ df[ [True, False, True] ] # df有三筆狀況下
 # eval(字串): 會把字串用python程式執行，即把字串的"/'移除，並用python執行該行
 eval("x = 4 + 3") ==> x = 4 + 3
 eval("['A','B','C']") ==> ['A','B','C']
+
+# **kwds
+DataFrame.apply(self, func, axis=0, broadcast=None, raw=False, reduce=None, result_type=None, args=(), **kwds)
+
+def test(s, **kwargs):
+    l = eval(s)
+    tags = kwargs["tag"]
+    if type(tags) == str:
+        tags = [tags]
+    for t in tags:
+        if t in l:
+            return True
+    return False
+    
+df["tags"].apply(test, tag=['children','demo'])
+
 
 # slicen
 [n:m] = 從index n 取到 index m-1
