@@ -3,23 +3,21 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
+# Basis concept
 DataFrame  1 : n Series
 Series 可以是一排 column or row
 
 
-# get columns :
 
+# get columns :
 ===> Series
 df ["column1"] 
-
 ===> Dataframe
 df[ ["column1", "column2" ]
 
-#get rows :
-
+# get rows :
 ===> Series
 df.iloc[n]
-
 ===> Dataframe
 df.head(n)
 df.tail(n)
@@ -27,14 +25,30 @@ df.iloc[n:m]     #n:start index(include), m: end index(exclude)
 df.iloc[n:m:s]   #n:start index(include), m: end index(exclude), s: steps
 df.iloc[n:m, x:y] 
 
-
 df.loc[]是依row的label來抓，如果沒有特別去設定，label就是0,1,2,...
 
 # change cell value
 df.loc[0,"R"] = 3
 df.at[1,"L"] = 2
 
+# step to change one column value
+step 1. 自定義轉換函數
+    def foo(x):
+        return do_something_for_x
+step 2. 取出一排column
+    dfc = df["column"]
+step 3. apply(fun) #會將每一個值個別丟入fun內取得結果
+    dfc.apply(foo)
+step 4. 設定新column給step 3的產出
+    df["new_column"] = dfc.apply(foo)
 
+# filter 用法
+df[跟資料比數一樣多的Ture/False 的 List/Series] # 注意是list/series
+df[ [True, False, True] ] # df有三筆狀況下
+
+# eval(字串): 會把字串用python程式執行，即把字串的"/'移除，並用python執行該行
+eval("x = 4 + 3") ==> x = 4 + 3
+eval("['A','B','C']") ==> ['A','B','C']
 
 # slicen
 [n:m] = 從index n 取到 index m-1
@@ -197,3 +211,4 @@ wb.save('H:/df_out.xlsx')
 # datafram to list
 df['column_name'].tolist()  #one column
 df.values.tolist() #list of lists
+
